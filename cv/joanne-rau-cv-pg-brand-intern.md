@@ -1,77 +1,53 @@
 # JOANNE (YONG-HAN) RAU
 
 Taipei, Taiwan · 0909-588-855 · yonghan031010@gmail.com
-Behance: [連結待補] · Portfolio: [連結待補] · Grandtivity Design team page: [連結待補]
+Behance: ［待補］ · Portfolio: ［待補］ · Grandtivity Design profile: ［待補］
 
----
-
-Brand strategy and design student currently building brands end-to-end at an integrated
-brand consultancy — from competitive analysis and positioning to identity systems and launch
-communications. Co-authored the brand strategy behind a successfully funded government grant
-application, and currently a core member of an in-house personal-care brand launching its
-first product. TOEIC 980/990; works and presents in English and Mandarin.
-
----
+**I read the world in two languages — text and visuals.** A double major in Foreign Languages and Visual Design, I work where narrative meets design: turning cultural context into brand language, and abstract ideas into identities people actually remember. Right now that means brand strategy at an integrated consultancy — competitive analysis, positioning, and the identity system for a personal-care brand launching this December.
 
 ## EDUCATION
 
-**National Taiwan University (NTU)** — Taipei, Taiwan | Sep 2023 – Jun 2028 (Expected)
+**National Taiwan University (NTU)** | Sep 2023 – Jun 2028 (Expected)
+
 - B.A. in Foreign Languages and Literatures
 - Interdisciplinary Bachelor's Degree (校學士) in Visual Design and Integrated Marketing Communications
 - **TOEIC 980/990** · JLPT N4
 
----
-
 ## INTERNSHIP EXPERIENCE
 
-**Grandtivity Design (物以類聚整合設計)** — Taipei, Taiwan
-*Brand Strategy & Design Intern* | Jul 2026 – Present
+**Grandtivity Design (物以類聚整合設計) — Brand Strategy & Design Intern** | Jul 2026 – Present
 
-- **Feebees (footwear).** Co-developed a three-tier brand architecture to solve a lifetime-value
-  problem: a durable product customers bought once and never replaced. **Authored the brand
-  direction and competitive analysis chapters** of the resulting proposal, which closed as a
-  funded project after securing government grant approval. Positioned Tier 2 toward an urban,
-  detail-oriented consumer, supported by CRM evidence across a 7,000-customer base.
-- **Spotime (in-house personal-care brand).** Core member of a two-person brand team. Built the
-  brand identity and messaging system from scratch and led competitive analysis, KOL mapping,
-  social content architecture and video production ahead of the brand's first product launch —
-  decorative hydrocolloid acne patches — in December 2026.
-- **Little Planet (小行星).** Diagnosing conversion problems on the client's sales pages; mapped
-  internal process logic, rebuilt brand strategy and positioning, and designed the sales and
-  course-curriculum diagrams. Ongoing.
-- Contributed brand and visual work across client projects for **CTBC**, **Wowprime** and
-  **ASUS ProArt**, operating inside live client timelines and review cycles.
+- **Feebees (footwear).** Co-developed a three-tier brand architecture to solve a lifetime-value problem: a durable product customers bought once and never replaced. **Authored the brand direction and competitive analysis chapters** of the resulting proposal, which closed as a funded project after securing government grant approval. Positioned Tier 2 toward an urban, detail-oriented consumer, informed by the client's CRM profile.
+- **Spotime (in-house personal-care brand).** Core member of a two-person brand team. Built the brand identity and messaging system from scratch and led competitive analysis, KOL mapping, social content architecture and video production ahead of the brand's first product launch — decorative hydrocolloid acne patches — in December 2026.
+- **Little Planet (小行星).** Diagnosing conversion problems on the client's sales pages; mapped internal process logic, rebuilt brand strategy and positioning, and designed the sales and course-curriculum diagrams. Ongoing.
+- Contributed brand and visual work across client projects for **CTBC**, **Wowprime** and **ASUS ProArt**, working inside live client timelines and review cycles.
 
-**National Taiwan University** — *EMI Training Tutor* | Sep 2023 – Present
-- Peer consultant for English as a Medium of Instruction courses: conducted classroom
-  observations and advised teaching assistants on lesson flow and bridging language gaps in
-  all-English teaching environments.
+**National Taiwan University — EMI Training Tutor** | Sep 2023 – Present
 
----
+- Peer consultant for English as a Medium of Instruction courses: ran classroom observations and advised teaching assistants on lesson flow and on bridging language gaps in all-English classrooms.
 
 ## PROJECTS & LEADERSHIP
 
-**Chief of Art Design** — 2025 NTU DFLL × EE Joint Camp | Apr – Aug 2025
-- Led brand identity and integrated communications for a cross-departmental project serving
-  nearly 200 participants.
-- Achieved a **single-post Instagram reach of 20,000 with zero paid media**, through
-  data-informed content strategy and culturally specific visual translation.
+**2026 Global Brand Competition, Taiwan Institute of Marketing Science — Team Leader** | Awarded Sep 2026
 
-**Coordinator** — 31st NTU Art Festival, "Rise and Fall" | Sep 2024 – May 2025
-- Ran the visual identity for NTU's flagship annual arts event across six months, spanning an
-  alternate reality game, public forums and an immersive exhibition.
-- Reached a **total Instagram reach of 56,994** through strategic social planning.
+- **Outstanding Proposal Award (優良提案獎)**, sustainable city marketing track. Led the proposal to reposition a Taipei public site left idle since 2014 — the former Taipei Children's Recreation Center — as a digital heritage hub rather than a redevelopment.
+- Built the full case: brand positioning and slogan, STP, cross-generational messaging, visual system, a phased public-private partnership rollout, a KPI framework, and an itemised **NT$25M budget** benchmarked against comparable Taipei adaptive-reuse sites.
+- Pre-empted the objections a public client raises — heritage regulation, Taipei's wet winter, community noise — with a dual-track mitigation plan.
 
-**10th KKBOX Campus Ambassador** — Content production and social media publishing.
+**2025 NTU DFLL × EE Joint Camp — Chief of Art Design** | Apr – Aug 2025
 
----
+- Led brand identity and integrated communications for a cross-departmental project serving nearly 200 participants.
+- Achieved a **single-post Instagram reach of 20,000 with zero paid media**, through data-informed content strategy and culturally specific visual translation.
+
+**31st NTU Art Festival, "Rise and Fall" — Coordinator** | Sep 2024 – May 2025
+
+- Ran the visual identity for NTU's flagship annual arts event across six months, spanning an alternate reality game, public forums and an immersive exhibition; **total Instagram reach 56,994**.
 
 ## HONORS & SKILLS
 
+- **10th KKBOX Campus Ambassador** — content production and social media publishing.
 - **2024 L'Oréal Digital & Marketing Summer Camp** — team case competition and pitch.
 - **2025 English Campus Image Poster Competition** — Honorable Mention (佳作).
-- **Fraktur typeface portfolio** published on Behance (Dec 2026); featured on the Grandtivity
-  Design company website.
-- **Tools:** Adobe Illustrator, Photoshop, InDesign · Figma · Canva · Notion · AI-assisted
-  design and content workflows (Claude).
+- **Fraktur typeface portfolio** published on Behance (Dec 2026); featured on the Grandtivity Design company website.
+- **Tools:** Adobe Illustrator, Photoshop, InDesign · Figma · Canva · Notion · AI-assisted design and content workflows.
 - **Languages:** Mandarin (native) · English (TOEIC 980/990) · Japanese (JLPT N4).
