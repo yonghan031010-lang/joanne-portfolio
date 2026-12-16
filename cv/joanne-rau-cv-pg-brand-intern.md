@@ -1,7 +1,7 @@
 # JOANNE (YONG-HAN) RAU
 
 Taipei, Taiwan · 0909-588-855 · yonghan031010@gmail.com
-Behance: ［待補］ · Portfolio: ［待補］ · Grandvity Design profile: ［待補］
+Behance: behance.net/yong-hanrau · Portfolio: ［待補］ · Grandvity Design: grandvity.com/about
 
 **I read the world in two languages — text and visuals.** A double major in Foreign Languages and Visual Design, I work where narrative meets design: turning cultural context into brand language, and abstract ideas into identities people actually remember. Right now that means brand strategy at an integrated consultancy — competitive analysis, positioning, and the identity system for a personal-care brand launching this December.
 
@@ -11,7 +11,7 @@ Behance: ［待補］ · Portfolio: ［待補］ · Grandvity Design profile: �
 
 - B.A. in Foreign Languages and Literatures
 - Interdisciplinary Bachelor's Degree (校學士) in Visual Design and Integrated Marketing Communications
-- **TOEIC 980/990** · JLPT N4
+- **TOEIC 980/990** · TOPIK Level 4 · JLPT N4
 
 ## INTERNSHIP EXPERIENCE
 
@@ -50,4 +50,4 @@ Behance: ［待補］ · Portfolio: ［待補］ · Grandvity Design profile: �
 - **2025 English Campus Image Poster Competition** — Honorable Mention (佳作).
 - **Fraktur typeface portfolio** published on Behance (Dec 2026); featured on the Grandvity Design company website.
 - **Tools:** Adobe Illustrator, Photoshop, InDesign · Figma · Canva · Notion · AI-assisted design and content workflows.
-- **Languages:** Mandarin (native) · English (TOEIC 980/990) · Japanese (JLPT N4).
+- **Languages:** Mandarin (native) · English (TOEIC 980/990) · Korean (TOPIK Level 4) · Japanese (JLPT N4).
