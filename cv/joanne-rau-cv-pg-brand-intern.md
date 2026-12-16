@@ -1,7 +1,7 @@
 # JOANNE (YONG-HAN) RAU
 
 Taipei, Taiwan · 0909-588-855 · yonghan031010@gmail.com
-Behance: ［待補］ · Portfolio: ［待補］ · Grandtivity Design profile: ［待補］
+Behance: ［待補］ · Portfolio: ［待補］ · Grandvity Design profile: ［待補］
 
 **I read the world in two languages — text and visuals.** A double major in Foreign Languages and Visual Design, I work where narrative meets design: turning cultural context into brand language, and abstract ideas into identities people actually remember. Right now that means brand strategy at an integrated consultancy — competitive analysis, positioning, and the identity system for a personal-care brand launching this December.
 
@@ -15,12 +15,12 @@ Behance: ［待補］ · Portfolio: ［待補］ · Grandtivity Design profile: 
 
 ## INTERNSHIP EXPERIENCE
 
-**Grandtivity Design (物以類聚整合設計) — Brand Strategy & Design Intern** | Jul 2026 – Present
+**Grandvity Design (物以類聚整合設計) — Brand Strategy & Design Intern** | Jul 2026 – Present
 
-- **Feebees (footwear).** Co-developed a three-tier brand architecture to solve a lifetime-value problem: a durable product customers bought once and never replaced. **Authored the brand direction and competitive analysis chapters** of the resulting proposal, which closed as a funded project after securing government grant approval. Positioned Tier 2 toward an urban, detail-oriented consumer, informed by the client's CRM profile.
+- **Wowprime "Crazy Food" app.** Brand strategy for the app of one of Taiwan's largest restaurant groups — **6.2M members, 20 brands, a 2.8 store rating**. Benchmarked seven competing apps, diagnosed the brand's current state across app, Facebook and Instagram, and built the deck that reduced the problem to three tasks: visual order, brand personality with member benefit, and a legible membership tier system. **The client adopted the direction and the project is now in design.**
 - **Spotime (in-house personal-care brand).** Core member of a two-person brand team. Built the brand identity and messaging system from scratch and led competitive analysis, KOL mapping, social content architecture and video production ahead of the brand's first product launch — decorative hydrocolloid acne patches — in December 2026.
-- **Little Planet (小行星).** Diagnosing conversion problems on the client's sales pages; mapped internal process logic, rebuilt brand strategy and positioning, and designed the sales and course-curriculum diagrams. Ongoing.
-- Contributed brand and visual work across client projects for **CTBC**, **Wowprime** and **ASUS ProArt**, working inside live client timelines and review cycles.
+- **Feebees (barefoot footwear).** Co-developed a three-tier brand architecture to solve a lifetime-value problem: a durable product customers bought once and never replaced. **Authored the brand direction and competitive analysis chapters** of the proposal, which closed as a funded project after securing government grant approval; the resulting Flow line is now on sale.
+- **Little Planet (visual integrated marketing agency).** Diagnosing why the client's sales pages fail to convert; mapped internal process logic and rebuilt brand positioning. Also contributed brand and visual work for **CTBC** and **ASUS ProArt**.
 
 **National Taiwan University — EMI Training Tutor** | Sep 2023 – Present
 
@@ -48,6 +48,6 @@ Behance: ［待補］ · Portfolio: ［待補］ · Grandtivity Design profile: 
 - **10th KKBOX Campus Ambassador** — content production and social media publishing.
 - **2024 L'Oréal Digital & Marketing Summer Camp** — team case competition and pitch.
 - **2025 English Campus Image Poster Competition** — Honorable Mention (佳作).
-- **Fraktur typeface portfolio** published on Behance (Dec 2026); featured on the Grandtivity Design company website.
+- **Fraktur typeface portfolio** published on Behance (Dec 2026); featured on the Grandvity Design company website.
 - **Tools:** Adobe Illustrator, Photoshop, InDesign · Figma · Canva · Notion · AI-assisted design and content workflows.
 - **Languages:** Mandarin (native) · English (TOEIC 980/990) · Japanese (JLPT N4).
