@@ -1,7 +1,7 @@
 # JOANNE (YONG-HAN) RAU
 
 Taipei, Taiwan · 0909-588-855 · yonghan031010@gmail.com
-Behance: behance.net/yong-hanrau · Portfolio: ［待補］ · Grandvity Design: grandvity.com/about
+Behance: behance.net/yong-hanrau · Portfolio: yonghan031010-lang.github.io/joanne-portfolio · Grandvity Design: grandvity.com/about
 
 **I read the world in two languages — text and visuals.** A double major in Foreign Languages and Visual Design, I work where narrative meets design: turning cultural context into brand language, and abstract ideas into identities people actually remember. Right now that means brand strategy at an integrated consultancy — competitive analysis, positioning, and the identity system for a personal-care brand launching this December.
 
@@ -33,6 +33,10 @@ Behance: behance.net/yong-hanrau · Portfolio: ［待補］ · Grandvity Design:
 - **Outstanding Proposal Award (優良提案獎)**, sustainable city marketing track. Led the proposal to reposition a Taipei public site left idle since 2014 — the former Taipei Children's Recreation Center — as a digital heritage hub rather than a redevelopment.
 - Built the full case: brand positioning and slogan, STP, cross-generational messaging, visual system, a phased public-private partnership rollout, a KPI framework, and an itemised **NT$25M budget** benchmarked against comparable Taipei adaptive-reuse sites.
 - Pre-empted the objections a public client raises — heritage regulation, Taipei's wet winter, community noise — with a dual-track mitigation plan.
+
+**NTU Dept. of Foreign Languages and Literatures Student Association — Vice President** | 2025
+
+- Served as the association's liaison with university offices, other departments and external organisations, and coordinated its events end to end.
 
 **2025 NTU DFLL × EE Joint Camp — Chief of Art Design** | Apr – Aug 2025
 
